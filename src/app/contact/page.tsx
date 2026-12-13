@@ -21,7 +21,7 @@ export default function ContactPage() {
         </p>
         <a
           href="mailto:info@sariaslanticaret.com"
-          className="mt-10 inline-flex h-10 w-52 items-center justify-center rounded bg-wheat text-sm font-medium text-ink transition-colors duration-300 hover:bg-wheat-dark"
+          className="mt-10 inline-flex h-10 w-52 items-center justify-center rounded bg-accent text-sm font-medium text-ink transition-colors duration-300 hover:bg-accent-dark"
         >
           Email Us
         </a>

@@ -36,7 +36,7 @@ export default function AboutPage() {
       <ol className="mt-16 space-y-10">
         {steps.map((step, i) => (
           <li key={step.title} className="grid grid-cols-[2.5rem_1fr]">
-            <span className="font-display text-xl text-wheat">{i + 1}</span>
+            <span className="font-display text-xl text-accent">{i + 1}</span>
             <div>
               <h2 className="font-display text-xl font-medium">{step.title}</h2>
               <p className="mt-2 text-sm text-ink-soft">{step.body}</p>

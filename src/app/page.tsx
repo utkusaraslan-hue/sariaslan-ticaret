@@ -26,7 +26,7 @@ export default function Home() {
         <div className="mt-8 flex flex-wrap justify-center gap-4">
           <Link
             href="/contact"
-            className="inline-flex h-10 w-52 items-center justify-center rounded bg-wheat text-sm font-medium text-ink transition-colors duration-300 hover:bg-wheat-dark"
+            className="inline-flex h-10 w-52 items-center justify-center rounded bg-accent text-sm font-medium text-ink transition-colors duration-300 hover:bg-accent-dark"
           >
             Request a Quote
           </Link>

@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Tesla DESIGN.md'den esinlenildi: tek kromatik vurgu rengi (wheat), geri kalan
+/* Tesla DESIGN.md'den esinlenildi: tek kromatik vurgu rengi (accent, turkuaz), geri kalan
    her şey beyaz/gri nötr — gölge/gradyan/çoklu renk yok ("radical subtraction"). */
 :root {
   --color-ink: #171a1a;
@@ -8,8 +8,8 @@
   --color-ink-faint: #6b6e6e;
   --color-paper: #ffffff;
   --color-paper-2: #f4f4f3;
-  --color-wheat: #c9a339;
-  --color-wheat-dark: #ab8a2e;
+  --color-accent: #00c9a7;
+  --color-accent-dark: #00a88c;
   --color-line: rgba(23, 26, 26, 0.1);
 }
 
@@ -19,8 +19,8 @@
   --color-ink-faint: var(--color-ink-faint);
   --color-paper: var(--color-paper);
   --color-paper-2: var(--color-paper-2);
-  --color-wheat: var(--color-wheat);
-  --color-wheat-dark: var(--color-wheat-dark);
+  --color-accent: var(--color-accent);
+  --color-accent-dark: var(--color-accent-dark);
   --color-line: var(--color-line);
   --font-display: var(--font-oswald), Verdana, Geneva, sans-serif;
   --font-sans: Verdana, Geneva, sans-serif;
