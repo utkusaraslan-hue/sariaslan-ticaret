@@ -2,8 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import heroPhoto from "@/assets/stock/wheat-field-hero.jpg";
 import { blogYazilari } from "@/data/blog";
-import { tmoFiyatlari, tmoSonGuncelleme } from "@/data/tmo-fiyatlari";
-import { formatTL, formatTarih } from "@/lib/format";
 
 export default function Home() {
   const sonYazi = blogYazilari[0];
@@ -22,21 +20,21 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-t from-silo via-silo/70 to-silo/30" />
         <div className="relative mx-auto max-w-6xl px-6 py-24 sm:py-32">
           <p className="text-sm font-semibold tracking-widest text-wheat">
-            DOĞRU FİYATA HUBUBAT TİCARETİ
+            PROCUREMENT SOLUTIONS
           </p>
           <h1 className="mt-4 max-w-2xl font-display text-5xl font-bold leading-[1.4] text-paper sm:text-6xl">
-            TEDARİKÇİDEN ALICIYA, DOĞRU FİYATA ULAŞTIRIYORUZ
+            EN İYİ FİYATI BİZ BULALIM
           </h1>
           <p className="mt-5 max-w-lg text-paper/75">
-            Ekmeklik ve makarnalık buğday, arpa ve mısırda tedarikçi ile
-            alıcıyı doğrudan buluşturuyoruz. Her gün güncel fiyat.
+            İhtiyacınız olan doğru mal veya hizmeti, sizin adınıza en
+            rekabetçi fiyata tedarik ediyoruz.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Link
-              href="/fiyatlar"
+              href="/iletisim"
               className="bg-wheat px-6 py-3 text-sm font-semibold uppercase tracking-wide text-silo transition-colors hover:bg-wheat-light"
             >
-              Fiyatlar
+              Teklif Al
             </Link>
             <Link
               href="/blog"
@@ -45,37 +43,6 @@ export default function Home() {
               Günlük Özet
             </Link>
           </div>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-6xl px-6 py-14">
-        <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <p className="text-xs font-semibold uppercase tracking-widest text-ink/50">
-            Güncel Fiyatlar — TMO Konya
-          </p>
-          <p className="text-xs text-ink/40">
-            Güncelleme: {formatTarih(tmoSonGuncelleme)}
-          </p>
-        </div>
-        <div className="mt-4 grid gap-px overflow-hidden border border-line bg-line sm:grid-cols-2">
-          {tmoFiyatlari.map((fiyat, i) => (
-            <div
-              key={fiyat.urun}
-              className={`bg-paper-2 p-6 ${
-                i === tmoFiyatlari.length - 1 && tmoFiyatlari.length % 2 === 1
-                  ? "sm:col-span-2"
-                  : ""
-              }`}
-            >
-              <p className="font-display text-lg font-medium uppercase text-ink">
-                {fiyat.urun}
-              </p>
-              <p className="mt-4 font-display text-2xl font-medium">
-                {formatTL(fiyat.fiyat)}
-                <span className="ml-1 text-sm text-ink/50">{fiyat.birim}</span>
-              </p>
-            </div>
-          ))}
         </div>
       </section>
 

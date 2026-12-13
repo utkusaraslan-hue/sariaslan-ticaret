@@ -4,11 +4,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import logo from "@/assets/logo.png";
-import MarketTicker from "./MarketTicker";
 
 const links = [
   { href: "/", label: "Ana Sayfa" },
-  { href: "/fiyatlar", label: "Fiyatlar" },
+  { href: "/hakkimizda", label: "Hakkımızda" },
   { href: "/blog", label: "Günlük Özet" },
   { href: "/iletisim", label: "İletişim" },
 ];
@@ -18,8 +17,6 @@ export default function SiteHeader() {
 
   return (
     <header>
-      <MarketTicker />
-
       <div className="border-b border-line bg-paper-2">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-6 px-6 py-3">
           <Link href="/" className="flex items-center gap-3">

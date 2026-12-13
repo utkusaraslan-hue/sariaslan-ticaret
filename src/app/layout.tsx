@@ -10,9 +10,9 @@ const oswald = Oswald({
 });
 
 export const metadata: Metadata = {
-  title: "Sarıaslan Ticaret — Hububat Alım Satım",
+  title: "Sarıaslan Ticaret — Procurement Solutions",
   description:
-    "Sarıaslan Ticaret; buğday, arpa ve mısır alım satımında güncel fiyat ve kalite bilgisi sunar.",
+    "Sarıaslan Ticaret; ihtiyacınız olan doğru mal veya hizmeti, sizin adınıza en rekabetçi fiyata tedarik eder.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
