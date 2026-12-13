@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import heroPhoto from "@/assets/stock/port-hero.jpg";
+import heroPhoto from "@/assets/stock/trade-map-hero.jpg";
 
 export default function Home() {
   return (
