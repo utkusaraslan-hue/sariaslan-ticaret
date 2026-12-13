@@ -6,7 +6,7 @@ export const formatTL = (value: number) =>
 // dilimlerinde bir gün geriye kayabilir.
 export const formatTarih = (isoDate: string) => {
   const [year, month, day] = isoDate.split("-").map(Number);
-  return new Date(year, month - 1, day).toLocaleDateString("tr-TR");
+  return new Date(year, month - 1, day).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 };
 
 export type FiyatYonu = "yukselis" | "dusus" | "sabit";

@@ -1,41 +1,27 @@
 @import "tailwindcss";
 
+/* Tesla DESIGN.md'den esinlenildi: tek kromatik vurgu rengi (wheat), geri kalan
+   her şey beyaz/gri nötr — gölge/gradyan/çoklu renk yok ("radical subtraction"). */
 :root {
-  --color-ink: #1a1512;
-  --color-paper: #f6f5f1;
-  --color-paper-2: #ffffff;
-  --color-silo: #171410;
-  --color-silo-2: #23201a;
-  --color-ticker: #100d09;
+  --color-ink: #171a1a;
+  --color-ink-soft: #3a3d3e;
+  --color-ink-faint: #6b6e6e;
+  --color-paper: #ffffff;
+  --color-paper-2: #f4f4f3;
   --color-wheat: #c9a339;
-  --color-wheat-light: #e4c869;
-  --color-moss: #33654a;
-  --color-moss-on-dark: #6fbf94;
-  --color-moss-pill: #e4efe7;
-  --color-rust: #9b3a2c;
-  --color-rust-on-dark: #e0796a;
-  --color-rust-pill: #f6e3df;
-  --color-line: rgba(26, 21, 18, 0.14);
-  --color-line-dark: rgba(245, 241, 230, 0.14);
+  --color-wheat-dark: #ab8a2e;
+  --color-line: rgba(23, 26, 26, 0.1);
 }
 
 @theme inline {
   --color-ink: var(--color-ink);
+  --color-ink-soft: var(--color-ink-soft);
+  --color-ink-faint: var(--color-ink-faint);
   --color-paper: var(--color-paper);
   --color-paper-2: var(--color-paper-2);
-  --color-silo: var(--color-silo);
-  --color-silo-2: var(--color-silo-2);
-  --color-ticker: var(--color-ticker);
   --color-wheat: var(--color-wheat);
-  --color-wheat-light: var(--color-wheat-light);
-  --color-moss: var(--color-moss);
-  --color-moss-on-dark: var(--color-moss-on-dark);
-  --color-moss-pill: var(--color-moss-pill);
-  --color-rust: var(--color-rust);
-  --color-rust-on-dark: var(--color-rust-on-dark);
-  --color-rust-pill: var(--color-rust-pill);
+  --color-wheat-dark: var(--color-wheat-dark);
   --color-line: var(--color-line);
-  --color-line-dark: var(--color-line-dark);
   --font-display: var(--font-oswald), Verdana, Geneva, sans-serif;
   --font-sans: Verdana, Geneva, sans-serif;
 }
@@ -59,28 +45,5 @@ body {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
-  }
-}
-
-@keyframes ticker-scroll {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-.animate-ticker {
-  animation: ticker-scroll 32s linear infinite;
-}
-
-.animate-ticker:hover {
-  animation-play-state: paused;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .animate-ticker {
-    animation: none;
   }
 }

@@ -6,18 +6,18 @@ import "./globals.css";
 const oswald = Oswald({
   variable: "--font-oswald",
   subsets: ["latin"],
-  weight: ["500", "700"],
+  weight: ["400", "500"],
 });
 
 export const metadata: Metadata = {
-  title: "Sarıaslan Ticaret — Procurement Solutions",
+  title: "Sariaslan Trade — Procurement Solutions",
   description:
-    "Sarıaslan Ticaret; ihtiyacınız olan doğru mal veya hizmeti, sizin adınıza en rekabetçi fiyata tedarik eder.",
+    "Sariaslan Trade sources the right goods and services on your behalf, at the most competitive price. You win the moment you buy.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="tr" className={`${oswald.variable} h-full`}>
+    <html lang="en" className={`${oswald.variable} h-full`}>
       <body className="flex min-h-full flex-col bg-paper font-sans text-ink antialiased">
         <SiteHeader />
         <main className="flex-1">{children}</main>
