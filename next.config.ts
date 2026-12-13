@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
       { source: "/hakkimizda", destination: "/about", permanent: true },
       { source: "/iletisim", destination: "/contact", permanent: true },
       { source: "/fiyatlar", destination: "/", permanent: true },
+      { source: "/blog/:path*", destination: "/", permanent: true },
     ];
   },
 };

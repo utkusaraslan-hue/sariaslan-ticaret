@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import heroPhoto from "@/assets/stock/wheat-field-hero.jpg";
+import heroPhoto from "@/assets/stock/port-hero.jpg";
 
 export default function Home() {
   return (
@@ -13,8 +13,8 @@ export default function Home() {
         className="object-cover"
         sizes="100vw"
       />
-      <div className="absolute inset-0 bg-black/35" />
-      <div className="relative mx-auto w-full max-w-6xl px-6 pb-24 text-center">
+      <div className="absolute inset-0 bg-black/45" />
+      <div className="relative mx-auto w-full max-w-6xl px-6 pb-14 text-center">
         <p className="text-sm font-medium text-paper/80">Procurement Solutions</p>
         <h1 className="mt-3 font-display text-4xl font-medium text-paper sm:text-5xl">
           You win the moment you buy.
